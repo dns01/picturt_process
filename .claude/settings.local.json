@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd D:/workspace/git-project/picture_process && npm create vite@latest . -- --template vue-ts)",
+      "Bash(cd D:/workspace/git-project/picture_process && npm install)",
+      "Bash(cd D:/workspace/git-project/picture_process && npm run type-check 2>&1)"
+    ]
+  }
+}
